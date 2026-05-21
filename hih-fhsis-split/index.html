@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HIH / FHSIS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  </head>
+  <body style="font-size: 12px">
+    <div id="root"></div>
+
+    <!-- React + Babel CDNs -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <!-- App source — loaded in order, components stay globally scoped -->
+    <script type="text/babel" data-presets="react" src="src/01-core.jsx"></script>  <!-- Design tokens, Icons, Status badges, Sidebar -->
+    <script type="text/babel" data-presets="react" src="src/02-telemedicine-base.jsx"></script>  <!-- Modals: Accept/Schedule/Profile/Drawer/Consent/Chart -->
+    <script type="text/babel" data-presets="react" src="src/03-telemedicine-call.jsx"></script>  <!-- VideoPanel + Consultation page -->
+    <script type="text/babel" data-presets="react" src="src/04-user-management.jsx"></script>  <!-- User Management -->
+    <script type="text/babel" data-presets="react" src="src/05-fhsis-forms.jsx"></script>  <!-- Family Planning, Infectious Disease, Oral Care + Report -->
+    <script type="text/babel" data-presets="react" src="src/06-fhsis-data-entry.jsx"></script>  <!-- FHSIS Data Entry module -->
+    <script type="text/babel" data-presets="react" src="src/07-fhsis-reports.jsx"></script>  <!-- FHSIS Reports module -->
+    <script type="text/babel" data-presets="react" src="src/08-reference-library.jsx"></script>  <!-- Reference Library -->
+    <script type="text/babel" data-presets="react" src="src/09-app-entry.jsx"></script>  <!-- TelemedicineModule + App mount -->
+  </body>
+</html>
